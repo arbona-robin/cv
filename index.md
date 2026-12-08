@@ -8,7 +8,7 @@ Freelance Web and Mobile Full Stack Developer
 
 <div id="webaddress">
 <a href="https://arbona.app">arbona.app</a>
-| <a href="https://www.linkedin.com/in/robin-arbona-7669761a2/">LinkedIn Profile</a>
+| <a href="https://www.linkedin.com/in/robin-arbona-07158a349/">LinkedIn Profile</a>
 | <a href="mailto:arbona.robin@gmail.com">arbona.robin@gmail.com</a>
 | <a href="tel:+33759658914">07 59 65 89 14</a>
 | Marseille, France
