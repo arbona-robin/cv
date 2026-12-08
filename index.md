@@ -9,8 +9,8 @@ Fullstack Developer | Web Apps & Custom Platforms | TypeScript
 <div id="webaddress">
 <a href="https://arbona.app">arbona.app</a>
 | <a href="mailto:arbona.robin@gmail.com">arbona.robin@gmail.com</a>
-| <a href="tel:+33633660712">06 33 66 07 12</a>
-| 8 Pl. des Moulins, 13002 Marseille, France
+| <a href="tel:+33759658914">07 59 65 89 14</a>
+| Marseille, France
 </div>
 
 ## Professional Experience
